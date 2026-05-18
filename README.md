@@ -353,17 +353,6 @@ or ADC averaging count.
 
 ---
 
-# Project Structure
-
-```text
-README.md
-LICENSE
-/releases
-    latest_controller.ino
-```
-
----
-
 # Credits
 
 Based on:
