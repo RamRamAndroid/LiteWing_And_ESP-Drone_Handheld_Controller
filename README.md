@@ -9,7 +9,7 @@ This project recreates the behavior of the official ESP-Drone mobile app using a
 # Features
 
 - ESP32 handheld transmitter
-- Compatible with LiteWing / ESP-Drone firmware
+- Compatible with LiteWing / ESP-Drone / ESPeedy firmware
 - Uses official ESP-Drone UDP + CRTP Commander protocol
 - OLED live telemetry display
 - Smooth joystick filtering
