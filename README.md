@@ -1,6 +1,6 @@
 # LiteWing ESP-Drone Handheld Controller
 
-DIY ESP32-based handheld transmitter for LiteWing / ESP-Drone drones using the official ESP-Drone Wi-Fi UDP protocol.
+DIY ESP32-based handheld transmitter for LiteWing / ESP-Drone / ESPeedy drones using the official ESP-Drone Wi-Fi UDP protocol.
 
 This project recreates the behavior of the official ESP-Drone mobile app using a physical ESP32 controller with analog joysticks and an OLED display.
 
