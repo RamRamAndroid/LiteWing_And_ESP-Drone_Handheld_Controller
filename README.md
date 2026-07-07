@@ -1,6 +1,6 @@
-# LiteWing ESP-Drone Handheld Controller
+# LiteWing and CodeMatrix ESP32 Drone and ESP-Drone Handheld Controller
 
-DIY ESP32-based handheld transmitter for LiteWing / ESP-Drone / ESPeedy drones using the official ESP-Drone Wi-Fi UDP protocol.
+DIY ESP32-based handheld transmitter for LiteWing / CodeMatrix ESP32 Drone / ESP-Drone / ESPeedy drones using the official ESP-Drone Wi-Fi UDP protocol.
 
 This project recreates the behavior of the official ESP-Drone mobile app using a physical ESP32 controller with analog joysticks and an OLED display.
 
@@ -9,7 +9,7 @@ This project recreates the behavior of the official ESP-Drone mobile app using a
 # Features
 
 - ESP32 handheld transmitter
-- Compatible with LiteWing / ESP-Drone / ESPeedy firmware
+- Compatible with LiteWing / CodeMatrix ESP32 Drone / ESP-Drone / ESPeedy firmware
 - Uses official ESP-Drone UDP + CRTP Commander protocol
 - OLED live telemetry display
 - Smooth joystick filtering
@@ -89,6 +89,7 @@ All joystick VCC pins must connect to 3.3V.
 Compatible with:
 
 - LiteWing
+- CodeMatrix ESP32 Drone
 - ESP-Drone firmware
 - ESP32 drone projects using ESP-Drone Commander packets
 
